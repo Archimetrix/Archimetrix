@@ -22,8 +22,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
 </div>
 
-###
-
+### 
+<div align="center">
+  <a href="mailto:genzd111@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact Me-blue?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</div>
 <div data-importer="profile-views" align="center">
   <img data-importer="profile-views" src="https://count.getloli.com/@:Archimetrix?theme=rule34&padding=7&scale=1&align=top&pixelated=1&darkmode=auto"  />
 </div>
